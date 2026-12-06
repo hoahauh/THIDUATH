@@ -1,0 +1,6 @@
+{
+  "name": "Liên đội TH&THCS Phước Hiệp — Quản trị Thi đua Khối Tiểu học",
+  "description": "Hệ thống giám sát, tính điểm nề nếp, phong trào, xếp loại thi đua thang 100 và trợ lý sư phạm chuyên trách cho Liên đội Khối Tiểu học (Sao Nhi đồng và Chi đội) Trường TH&THCS Phước Hiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
